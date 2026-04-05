@@ -1,0 +1,61 @@
+:root {
+    --gold: #d4af37;
+    --navy: #0a192f;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Open Sans', sans-serif; background: #fdfdfd; color: var(--navy); scroll-behavior: smooth; }
+
+/* Navbar */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 8%; background: var(--navy); position: sticky; top: 0; z-index: 1000;
+}
+.logo { color: white; font-weight: 900; font-size: 1.6rem; }
+.logo span { color: var(--gold); }
+.nav-links a { color: white; text-decoration: none; margin-left: 25px; font-weight: 600; font-size: 0.9rem; transition: 0.3s; }
+.nav-links a:hover { color: var(--gold); }
+.btn-nav { background: var(--gold); padding: 10px 20px; border-radius: 5px; color: var(--navy) !important; }
+
+/* Hero Section */
+.hero {
+    height: 85vh; background: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80') center/cover;
+    display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+}
+.hero-content { max-width: 800px; padding: 20px; }
+.badge { background: var(--gold); color: black; padding: 6px 15px; border-radius: 20px; font-weight: bold; font-size: 0.8rem; }
+.hero h1 { font-size: 4rem; margin: 20px 0; font-family: 'Montserrat'; }
+.hero p { font-size: 1.2rem; margin-bottom: 40px; opacity: 0.9; }
+.btn-primary { background: var(--gold); color: black; padding: 18px 35px; text-decoration: none; border-radius: 5px; font-weight: bold; transition: 0.3s; display: inline-block; }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(212, 175, 55, 0.4); }
+
+/* Stats */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); padding: 60px 10%; background: var(--gold); text-align: center; color: var(--navy); }
+.stat-item h3 { font-size: 2.5rem; margin-bottom: 5px; }
+.stat-item p { font-weight: bold; }
+
+/* Course Cards */
+.courses { padding: 100px 10%; background: #f4f7f6; }
+.section-title { text-align: center; margin-bottom: 60px; }
+.underline { width: 60px; height: 4px; background: var(--gold); margin: 15px auto; }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+.course-card { background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.4s; position: relative; overflow: hidden; }
+.course-card:hover { transform: translateY(-10px); border-bottom: 5px solid var(--gold); }
+.card-icon { position: absolute; top: 10px; right: 20px; font-size: 2.5rem; font-weight: 900; color: rgba(10, 25, 47, 0.05); }
+
+/* Contact Form */
+.contact { padding: 100px 10%; background: var(--navy); display: flex; justify-content: center; }
+.contact-box { background: white; padding: 50px; border-radius: 20px; max-width: 600px; width: 100%; text-align: center; }
+form { display: flex; flex-direction: column; gap: 15px; margin-top: 30px; }
+form input, form select { padding: 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; outline: none; }
+form button { background: var(--gold); border: none; padding: 18px; font-weight: bold; border-radius: 8px; cursor: pointer; font-size: 1.1rem; }
+
+footer { background: #050c16; color: white; padding: 30px; text-align: center; opacity: 0.8; }
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .nav-links { display: none; }
+}
